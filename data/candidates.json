@@ -22,5 +22,11 @@
     "source": "nip87",
     "reason": "nip87_unverified",
     "first_seen": "2026-11-25T21:32:19.183968Z"
+  },
+  {
+    "url": "https://mint.dev.orangepill.kr",
+    "source": "nip87",
+    "reason": "nip87_unverified",
+    "first_seen": "2026-11-29T06:59:56.818237Z"
   }
 ]
