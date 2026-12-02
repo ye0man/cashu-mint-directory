@@ -16,5 +16,17 @@
     "source": "nip87",
     "reason": "host is a denylisted or non-public host",
     "first_seen": "2026-11-16T11:06:09.633685Z"
+  },
+  {
+    "url": "https://mint.efectivodigital.mx",
+    "source": "nip87",
+    "reason": "nip87_unverified",
+    "first_seen": "2026-12-02T01:58:12.924733Z"
+  },
+  {
+    "url": "https://mint.dev.orangepill.kr",
+    "source": "nip87",
+    "reason": "nip87_unverified",
+    "first_seen": "2026-12-02T01:58:13.120826Z"
   }
 ]
