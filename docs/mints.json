@@ -2,7 +2,7 @@
   {
     "url": "https://mint.nostrzap.me",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:29.843025Z",
+    "last_seen": "2026-12-08T01:48:06.594207Z",
     "name": "mint.nostrzap.me",
     "implementation": "cdk-mintd",
     "version": "0.18.5",
@@ -72,7 +72,7 @@
   {
     "url": "https://mint.fredix.xyz",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:14.975451Z",
+    "last_seen": "2026-12-08T01:47:49.733781Z",
     "name": "Mint fredix",
     "implementation": "cdk-mintd",
     "version": "0.18.4",
@@ -141,7 +141,7 @@
   {
     "url": "https://mint.21linz.at",
     "status": "online",
-    "last_seen": "2026-12-07T07:43:48.324709Z",
+    "last_seen": "2026-12-08T01:47:23.318075Z",
     "name": "21linz Cashu Mint",
     "implementation": "cdk-mintd",
     "version": "0.18.3",
@@ -212,7 +212,7 @@
   {
     "url": "https://mint.lnw.cash",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:21.411396Z",
+    "last_seen": "2026-12-08T01:47:57.226890Z",
     "name": "LNWCASH",
     "implementation": "cdk-mintd",
     "version": "0.18.3",
@@ -295,7 +295,7 @@
   {
     "url": "https://mint.minibits.cash/Bitcoin",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:27.121031Z",
+    "last_seen": "2026-12-08T01:48:03.486556Z",
     "name": "Minibits mint",
     "implementation": "cdk-mintd",
     "version": "0.18.3",
@@ -376,7 +376,7 @@
   {
     "url": "https://mint-f8xsif6.cdv.be-bop.dev",
     "status": "online",
-    "last_seen": "2026-12-07T07:43:46.839612Z",
+    "last_seen": "2026-12-08T01:47:22.155576Z",
     "name": "Mint A (identified)",
     "implementation": "cdk-mintd",
     "version": "0.18.3",
@@ -470,7 +470,7 @@
   {
     "url": "https://mint.sovran.money",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:32.791919Z",
+    "last_seen": "2026-12-08T01:48:10.819070Z",
     "name": "Sovran Mint",
     "implementation": "cdk-mintd",
     "version": "0.18.3",
@@ -550,7 +550,7 @@
   {
     "url": "https://mint.103100.xyz",
     "status": "online",
-    "last_seen": "2026-12-07T07:43:47.499678Z",
+    "last_seen": "2026-12-08T01:47:22.655936Z",
     "name": "cdk-mintd",
     "implementation": "cdk-mintd",
     "version": "0.18.2",
@@ -620,7 +620,7 @@
   {
     "url": "https://mint.kashir.xyz",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:18.473393Z",
+    "last_seen": "2026-12-08T01:47:53.415251Z",
     "name": "Kashir Mint",
     "implementation": "cdk-mintd",
     "version": "0.18.2",
@@ -690,7 +690,7 @@
   {
     "url": "https://m7.mountainlake.io",
     "status": "online",
-    "last_seen": "2026-12-07T07:43:46.500435Z",
+    "last_seen": "2026-12-08T01:47:21.720980Z",
     "name": "Mountainlake M7",
     "implementation": "cdk-mintd",
     "version": "0.18.2",
@@ -771,7 +771,7 @@
   {
     "url": "https://mint.ucash.space",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:33.195359Z",
+    "last_seen": "2026-12-08T01:48:11.344500Z",
     "name": "ucash mint",
     "implementation": "cdk-mintd",
     "version": "0.18.2",
@@ -841,7 +841,7 @@
   {
     "url": "https://mint.macadamia.cash",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:22.177430Z",
+    "last_seen": "2026-12-08T01:47:58.156505Z",
     "name": "macadamia Mint",
     "implementation": "cdk-mintd",
     "version": "0.18.1",
@@ -910,7 +910,7 @@
   {
     "url": "https://testnut.cashu.space",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:37.410031Z",
+    "last_seen": "2026-12-08T01:48:17.385442Z",
     "name": "Testnut mint",
     "implementation": "cdk-mintd",
     "version": "0.18.1",
@@ -1019,7 +1019,7 @@
   {
     "url": "https://mint.hedwig.sh",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:17.071854Z",
+    "last_seen": "2026-12-08T01:47:51.890506Z",
     "name": "Hedwig Cashu Mint",
     "implementation": "cdk-mintd",
     "version": "0.18.0-rc.3",
@@ -1099,7 +1099,7 @@
   {
     "url": "https://mint.westernbtc.com",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:34.135159Z",
+    "last_seen": "2026-12-08T01:48:12.102536Z",
     "name": "WesternBTC Cashu mint",
     "implementation": "cdk-mintd",
     "version": "0.17.6",
@@ -1180,7 +1180,7 @@
   {
     "url": "https://mint.hanbitkorea.org",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:16.331217Z",
+    "last_seen": "2026-12-08T01:47:51.175997Z",
     "name": "Hanbit mint",
     "implementation": "cdk-mintd",
     "version": "0.17.3",
@@ -1251,7 +1251,7 @@
   {
     "url": "https://mint.lemonfizz.st",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:19.594143Z",
+    "last_seen": "2026-12-08T01:47:54.892077Z",
     "name": "LemonFizz Mint",
     "implementation": "cdk-mintd",
     "version": "0.17.3",
@@ -1331,7 +1331,7 @@
   {
     "url": "https://cashu.centurymetadata.org",
     "status": "online",
-    "last_seen": "2026-12-07T07:43:40.721255Z",
+    "last_seen": "2026-12-08T01:47:15.418420Z",
     "name": "Century Metadata Test Mint",
     "implementation": "cdk-mintd",
     "version": "0.15.1",
@@ -1414,7 +1414,7 @@
   {
     "url": "https://mint.lndiscs.duckdns.org",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:19.687686Z",
+    "last_seen": "2026-12-08T01:47:55.242030Z",
     "name": "Minty Fresh Mint",
     "implementation": "cdk-mintd",
     "version": "0.13.4",
@@ -1481,7 +1481,7 @@
   {
     "url": "https://lekmint.cash/api",
     "status": "online",
-    "last_seen": "2026-12-07T07:43:45.573711Z",
+    "last_seen": "2026-12-08T01:47:20.651043Z",
     "name": "Lek Mint",
     "implementation": "LekMint",
     "version": "1.1.2",
@@ -1529,7 +1529,7 @@
   {
     "url": "https://mint.28waves.com",
     "status": "online",
-    "last_seen": "2026-12-07T07:43:49.281536Z",
+    "last_seen": "2026-12-08T01:47:24.427095Z",
     "name": "28MINT",
     "implementation": "Nutshell",
     "version": "0.22.1",
@@ -1599,7 +1599,7 @@
   {
     "url": "https://antifiat.cash",
     "status": "online",
-    "last_seen": "2026-12-07T07:43:18.527974Z",
+    "last_seen": "2026-12-08T01:46:52.295885Z",
     "name": "antifiat mint",
     "implementation": "Nutshell",
     "version": "0.22.1",
@@ -1670,7 +1670,7 @@
   {
     "url": "https://cashu.21m.lol",
     "status": "online",
-    "last_seen": "2026-12-07T07:43:39.663611Z",
+    "last_seen": "2026-12-08T01:47:14.502979Z",
     "name": "cashu.21m.lol",
     "implementation": "Nutshell",
     "version": "0.22.1",
@@ -1741,7 +1741,7 @@
   {
     "url": "https://forge.flashapp.me",
     "status": "online",
-    "last_seen": "2026-12-07T07:43:45.151745Z",
+    "last_seen": "2026-12-08T01:47:19.927022Z",
     "name": "Forge",
     "implementation": "Nutshell",
     "version": "0.22.1",
@@ -1825,7 +1825,7 @@
   {
     "url": "https://kashu.me",
     "status": "online",
-    "last_seen": "2026-12-07T07:43:45.540102Z",
+    "last_seen": "2026-12-08T01:47:20.464203Z",
     "name": "Kashu.me",
     "implementation": "Nutshell",
     "version": "0.22.1",
@@ -1896,7 +1896,7 @@
   {
     "url": "https://mint.cubabitcoin.org",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:13.644188Z",
+    "last_seen": "2026-12-08T01:47:48.230234Z",
     "name": "Mint Cuba Bitcoin",
     "implementation": "Nutshell",
     "version": "0.22.1",
@@ -1965,7 +1965,7 @@
   {
     "url": "https://mint.mintlnd.org",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:27.490668Z",
+    "last_seen": "2026-12-08T01:48:04.038240Z",
     "name": "MintLND",
     "implementation": "Nutshell",
     "version": "0.22.1",
@@ -2012,7 +2012,7 @@
     "nut4_disabled": false,
     "nut5_disabled": false,
     "pubkey": "020d0c305e10741a6b207352880be21bccd985eec4b8cc2d7ec4cfc64070b300f3",
-    "time_offset_seconds": 0,
+    "time_offset_seconds": 1,
     "stale_reasons": [
       "missing_contact"
     ],
@@ -2036,7 +2036,7 @@
   {
     "url": "https://mint.mikelcalvo.net",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:23.153147Z",
+    "last_seen": "2026-12-08T01:47:59.456557Z",
     "name": "MK Mint",
     "implementation": "Nutshell",
     "version": "0.22.1",
@@ -2083,7 +2083,7 @@
     "nut4_disabled": false,
     "nut5_disabled": false,
     "pubkey": "023c87c6aa15bb7158fb59661973e73930e4351634fa1b7d56988df8441fa021f2",
-    "time_offset_seconds": 1,
+    "time_offset_seconds": 0,
     "stale_reasons": [],
     "discovered_via": [
       "cashumints",
@@ -2105,7 +2105,7 @@
   {
     "url": "https://mint.mountainlake.io",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:28.309411Z",
+    "last_seen": "2026-12-08T01:48:05.040762Z",
     "name": "Mountainlake M5",
     "implementation": "Nutshell",
     "version": "0.22.1",
@@ -2174,7 +2174,7 @@
   {
     "url": "https://mint.nodenebula.com",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:28.542387Z",
+    "last_seen": "2026-12-08T01:48:05.404858Z",
     "name": "Nebula",
     "implementation": "Nutshell",
     "version": "0.22.1",
@@ -2243,7 +2243,7 @@
   {
     "url": "https://mint.unclerics.cash",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:33.846033Z",
+    "last_seen": "2026-12-08T01:48:11.916170Z",
     "name": "Uncle Ric's 2.0",
     "implementation": "Nutshell",
     "version": "0.22.1",
@@ -2311,7 +2311,7 @@
   {
     "url": "https://mint.lnpay.cz",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:20.069963Z",
+    "last_seen": "2026-12-08T01:47:55.787178Z",
     "name": "LNpay Mint",
     "implementation": "Nutshell",
     "version": "0.22.0",
@@ -2380,7 +2380,7 @@
   {
     "url": "https://21mint.me",
     "status": "online",
-    "last_seen": "2026-12-07T07:43:17.745826Z",
+    "last_seen": "2026-12-08T01:46:51.289593Z",
     "name": "21Mint",
     "implementation": "Nutshell",
     "version": "0.21.0",
@@ -2427,7 +2427,7 @@
     "nut4_disabled": false,
     "nut5_disabled": false,
     "pubkey": "0353208248b23df42633d981fc6a75ffb4020c554d0a445f01a00d97fdd2f31de0",
-    "time_offset_seconds": 46,
+    "time_offset_seconds": 74,
     "stale_reasons": [],
     "discovered_via": [
       "cashumints",
@@ -2449,7 +2449,7 @@
   {
     "url": "https://cashu.boats",
     "status": "online",
-    "last_seen": "2026-12-07T07:43:39.853608Z",
+    "last_seen": "2026-12-08T01:47:14.626639Z",
     "name": "Kinda Reckless Mint",
     "implementation": "Nutshell",
     "version": "0.21.0",
@@ -2518,7 +2518,7 @@
   {
     "url": "https://mint.satscribe.me",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:30.917563Z",
+    "last_seen": "2026-12-08T01:48:08.670952Z",
     "name": "SatScribe Mint",
     "implementation": "Nutshell",
     "version": "0.21.0",
@@ -2589,7 +2589,7 @@
   {
     "url": "https://mint.chorus.community",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:13.071877Z",
+    "last_seen": "2026-12-08T01:47:47.369275Z",
     "name": "Chorus OFF Mint",
     "implementation": "Nutshell",
     "version": "0.20.3.1",
@@ -2665,7 +2665,7 @@
   {
     "url": "https://mint.colbitcoin.com",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:13.529305Z",
+    "last_seen": "2026-12-08T01:47:47.974180Z",
     "name": "Mint ColBitcoin",
     "implementation": "Nutshell",
     "version": "0.20.3",
@@ -2733,7 +2733,7 @@
   {
     "url": "https://mint.nostrfeed.com",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:29.112554Z",
+    "last_seen": "2026-12-08T01:48:05.994898Z",
     "name": "NostrFeed Mint",
     "implementation": "Nutshell",
     "version": "0.20.3",
@@ -2803,7 +2803,7 @@
   {
     "url": "https://mint.sharegap.net",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:31.132227Z",
+    "last_seen": "2026-12-08T01:48:08.861247Z",
     "name": "Nostrodomo Mint",
     "implementation": "Nutshell",
     "version": "0.20.3",
@@ -2877,7 +2877,7 @@
   {
     "url": "https://mint.nuts.cash",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:30.252614Z",
+    "last_seen": "2026-12-08T01:48:07.781546Z",
     "name": "Nuts",
     "implementation": "Nutshell",
     "version": "0.20.3",
@@ -2947,7 +2947,7 @@
   {
     "url": "https://mint.lnvoltz.com",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:20.588662Z",
+    "last_seen": "2026-12-08T01:47:56.479899Z",
     "name": "Voltz Mint",
     "implementation": "Nutshell",
     "version": "0.20.3",
@@ -2993,7 +2993,7 @@
     "nut4_disabled": true,
     "nut5_disabled": false,
     "pubkey": "0241d9e8b02e75d6e2bcddfc772657a167b302b6d96a96a91be44672a3992a59e9",
-    "time_offset_seconds": 1,
+    "time_offset_seconds": 0,
     "stale_reasons": [],
     "discovered_via": [
       "cashumints",
@@ -3015,7 +3015,7 @@
   {
     "url": "https://mint.cashu.chat",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:12.505814Z",
+    "last_seen": "2026-12-08T01:47:46.597989Z",
     "name": "cashu.chat",
     "implementation": "Nutshell",
     "version": "0.20.2",
@@ -3084,7 +3084,7 @@
   {
     "url": "https://mint.gitvid.net",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:15.146967Z",
+    "last_seen": "2026-12-08T01:47:49.952088Z",
     "name": "Cashu mint",
     "implementation": "Nutshell",
     "version": "0.20.1",
@@ -3154,7 +3154,7 @@
   {
     "url": "https://mint.mjex.me",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:27.625562Z",
+    "last_seen": "2026-12-08T01:48:04.282058Z",
     "name": "mjex.me cashu mint",
     "implementation": "Nutshell",
     "version": "0.20.0",
@@ -3223,7 +3223,7 @@
   {
     "url": "https://rugs.cashu.exchange",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:35.485487Z",
+    "last_seen": "2026-12-08T01:48:14.914493Z",
     "name": "Rugs Monthly",
     "implementation": "Nutshell",
     "version": "0.0.1",
@@ -3293,7 +3293,7 @@
   {
     "url": "https://rugs01.cashu.exchange",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:36.089352Z",
+    "last_seen": "2026-12-08T01:48:15.509819Z",
     "name": "Rugs Monthly 01",
     "implementation": "Nutshell",
     "version": "0.0.1",
@@ -3360,7 +3360,7 @@
   {
     "url": "https://mint.hashu.io",
     "status": "online",
-    "last_seen": "2026-12-07T07:44:16.596207Z",
+    "last_seen": "2026-12-08T01:47:51.292481Z",
     "name": "Hashu",
     "implementation": "Unknown",
     "version": "",
@@ -3435,7 +3435,7 @@
   {
     "url": "https://mint.sortug.com",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:32.571900Z",
+    "last_seen": "2026-12-08T01:48:10.574431Z",
     "name": "Sortug造逼厂",
     "implementation": "cdk-mintd",
     "version": "0.17.1",
@@ -3562,7 +3562,7 @@
   {
     "url": "https://mint.coinos.io",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:13.327641Z",
+    "last_seen": "2026-12-08T01:47:47.658326Z",
     "name": "Coinos",
     "implementation": "Nutshell",
     "version": "0.22.1",
@@ -3634,7 +3634,7 @@
   {
     "url": "https://mint.wolfcoil.com",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:34.217013Z",
+    "last_seen": "2026-12-08T01:48:12.958462Z",
     "name": "peeenuts",
     "implementation": "Nutshell",
     "version": "0.21.0",
@@ -3705,7 +3705,7 @@
   {
     "url": "https://8333.space:3338",
     "status": "offline",
-    "last_seen": "2026-12-07T07:43:18.129865Z",
+    "last_seen": "2026-12-08T01:46:51.805890Z",
     "name": "Cashu test mint",
     "implementation": "Nutshell",
     "version": "0.20.3.1",
@@ -3778,7 +3778,7 @@
   {
     "url": "https://mint.solife.me",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:32.059754Z",
+    "last_seen": "2026-12-08T01:48:10.153243Z",
     "name": "Solife Mint",
     "implementation": "Nutshell",
     "version": "0.20.3",
@@ -3847,7 +3847,7 @@
   {
     "url": "https://mint.btcforplebs.com",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:11.861675Z",
+    "last_seen": "2026-12-08T01:47:46.060682Z",
     "name": "BTCforPlebs Mint",
     "implementation": "Nutshell",
     "version": "0.20.1",
@@ -3917,7 +3917,7 @@
   {
     "url": "https://cashu.cz",
     "status": "offline",
-    "last_seen": "2026-12-07T07:43:41.055390Z",
+    "last_seen": "2026-12-08T01:47:15.878211Z",
     "name": "cashu.cz",
     "implementation": "Nutshell",
     "version": "0.20.1",
@@ -3973,7 +3973,7 @@
   {
     "url": "https://mint.routstr.com",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:30.391677Z",
+    "last_seen": "2026-12-08T01:48:08.109923Z",
     "name": "RoutstrMint",
     "implementation": "Nutshell",
     "version": "0.20.0",
@@ -4045,7 +4045,7 @@
   {
     "url": "https://mint.endfiat.money",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:14.359060Z",
+    "last_seen": "2026-12-08T01:47:49.114680Z",
     "name": "Cashu mint",
     "implementation": "Nutshell",
     "version": "0.19.2",
@@ -4116,7 +4116,7 @@
   {
     "url": "https://mint.mineracks.com",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:26.777921Z",
+    "last_seen": "2026-12-08T01:48:03.045037Z",
     "name": "Mineracks Mint",
     "implementation": "Nutshell",
     "version": "0.19.2",
@@ -4187,7 +4187,7 @@
   {
     "url": "https://mint.belgianbitcoinembassy.org",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:11.804973Z",
+    "last_seen": "2026-12-08T01:47:45.952742Z",
     "name": "BBE Cashu mint",
     "implementation": "Nutshell",
     "version": "0.18.2",
@@ -4257,7 +4257,7 @@
   {
     "url": "https://lnb.bolverker.com/cashu/api/v1/GZjPXyQXsgnZEgKZsLRQyy",
     "status": "offline",
-    "last_seen": "2026-12-07T07:43:45.966529Z",
+    "last_seen": "2026-12-08T01:47:20.920799Z",
     "name": "Mycelium Mint",
     "implementation": "Nutshell",
     "version": "0.18.2",
@@ -4312,7 +4312,7 @@
   {
     "url": "https://nofee.testnut.cashu.space",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:34.414481Z",
+    "last_seen": "2026-12-08T01:48:13.356797Z",
     "name": "Testnut feeless mint",
     "implementation": "Nutshell",
     "version": "0.18.2",
@@ -4384,7 +4384,7 @@
   {
     "url": "https://mint.0xchat.com",
     "status": "offline",
-    "last_seen": "2026-12-07T07:43:46.877502Z",
+    "last_seen": "2026-12-08T01:47:22.254393Z",
     "name": "0xchat mint",
     "implementation": "Nutshell",
     "version": "0.18.1",
@@ -4454,7 +4454,7 @@
   {
     "url": "https://mint.lnserver.com",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:20.186316Z",
+    "last_seen": "2026-12-08T01:47:55.915492Z",
     "name": "LNServer Mint",
     "implementation": "Nutshell",
     "version": "0.18.1",
@@ -4523,7 +4523,7 @@
   {
     "url": "https://mint.cypherflow.ai",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:13.951307Z",
+    "last_seen": "2026-12-08T01:47:48.585971Z",
     "name": "Cypherflow Mint",
     "implementation": "Nutshell",
     "version": "0.18.0",
@@ -4591,7 +4591,7 @@
   {
     "url": "https://mint.instant.gr",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:17.876513Z",
+    "last_seen": "2026-12-08T01:47:52.976401Z",
     "name": "Instant Mint",
     "implementation": "Nutshell",
     "version": "0.18.0",
@@ -4659,7 +4659,7 @@
   {
     "url": "https://mint.agorist.space",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:10.930104Z",
+    "last_seen": "2026-12-08T01:47:44.447753Z",
     "name": "Agorist Cashu Mint",
     "implementation": "Nutshell",
     "version": "0.17.0",
@@ -4729,7 +4729,7 @@
   {
     "url": "https://bb.mountainlake.io/cashu/api/v1/WpczZwvNES7wMa8ForKGmh",
     "status": "offline",
-    "last_seen": "2026-12-07T07:43:18.883649Z",
+    "last_seen": "2026-12-08T01:46:53.089177Z",
     "name": "bb.mountainlake.io",
     "implementation": "",
     "version": "",
@@ -4774,7 +4774,7 @@
   {
     "url": "https://bitcoin.aleafnd.org/cashu",
     "status": "offline",
-    "last_seen": "2026-12-07T07:43:18.931848Z",
+    "last_seen": "2026-12-08T01:46:53.171948Z",
     "name": "bitcoin.aleafnd.org",
     "implementation": "",
     "version": "",
@@ -4819,7 +4819,7 @@
   {
     "url": "https://bitcointxoko.com/cashu/api/v1/dMk78c5aR7uhHzcqH3Bwqp",
     "status": "offline",
-    "last_seen": "2026-12-07T07:43:39.438967Z",
+    "last_seen": "2026-12-08T01:47:14.195487Z",
     "name": "bitcointxoko.com",
     "implementation": "",
     "version": "",
@@ -4865,7 +4865,7 @@
   {
     "url": "https://btc.aleafnd.org/cashu",
     "status": "offline",
-    "last_seen": "2026-12-07T07:43:39.484157Z",
+    "last_seen": "2026-12-08T01:47:14.257636Z",
     "name": "btc.aleafnd.org",
     "implementation": "",
     "version": "",
@@ -4911,7 +4911,7 @@
   {
     "url": "https://cashu.mineracks.com",
     "status": "offline",
-    "last_seen": "2026-12-07T07:43:44.668592Z",
+    "last_seen": "2026-12-08T01:47:19.431165Z",
     "name": "cashu.mineracks.com",
     "implementation": "",
     "version": "",
@@ -4956,7 +4956,7 @@
   {
     "url": "https://lnwallet.app/cashu/api/v1/9tZLEVyknrtaGxeBjEecc4",
     "status": "offline",
-    "last_seen": "2026-12-07T07:43:46.039335Z",
+    "last_seen": "2026-12-08T01:47:21.092472Z",
     "name": "lnwallet.app",
     "implementation": "",
     "version": "",
@@ -5001,7 +5001,7 @@
   {
     "url": "https://mint.azzamo.net",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:11.063240Z",
+    "last_seen": "2026-12-08T01:47:44.611048Z",
     "name": "mint.azzamo.net",
     "implementation": "",
     "version": "",
@@ -5047,7 +5047,7 @@
   {
     "url": "https://mint.ckuemmerle.com",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:13.120431Z",
+    "last_seen": "2026-12-08T01:47:47.456297Z",
     "name": "mint.ckuemmerle.com",
     "implementation": "",
     "version": "",
@@ -5092,7 +5092,7 @@
   {
     "url": "https://mint.gwoq.com",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:15.595096Z",
+    "last_seen": "2026-12-08T01:47:50.581932Z",
     "name": "mint.gwoq.com",
     "implementation": "",
     "version": "",
@@ -5137,7 +5137,7 @@
   {
     "url": "https://mint.lnfast.com",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:19.729681Z",
+    "last_seen": "2026-12-08T01:47:55.341938Z",
     "name": "mint.lnfast.com",
     "implementation": "",
     "version": "",
@@ -5183,7 +5183,7 @@
   {
     "url": "https://mint.lnwallet.app",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:21.543916Z",
+    "last_seen": "2026-12-08T01:47:57.397820Z",
     "name": "mint.lnwallet.app",
     "implementation": "",
     "version": "",
@@ -5229,7 +5229,7 @@
   {
     "url": "https://mint.lnwasanee.com",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:21.580198Z",
+    "last_seen": "2026-12-08T01:47:57.508193Z",
     "name": "mint.lnwasanee.com",
     "implementation": "",
     "version": "",
@@ -5275,7 +5275,7 @@
   {
     "url": "https://mint.nostrich.cc",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:29.412538Z",
+    "last_seen": "2026-12-08T01:48:06.172761Z",
     "name": "mint.nostrich.cc",
     "implementation": "",
     "version": "",
@@ -5321,7 +5321,7 @@
   {
     "url": "https://mint.nutmix.cash",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:29.912959Z",
+    "last_seen": "2026-12-08T01:48:07.066162Z",
     "name": "mint.nutmix.cash",
     "implementation": "",
     "version": "",
@@ -5367,7 +5367,7 @@
   {
     "url": "https://mint.quixote.cash/cashu/api/v1/TX6nZECe8r6hjDxtdA6N5b",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:30.339249Z",
+    "last_seen": "2026-12-08T01:48:07.999757Z",
     "name": "mint.quixote.cash",
     "implementation": "",
     "version": "",
@@ -5412,7 +5412,7 @@
   {
     "url": "https://mint.slnstudio.info",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:31.850076Z",
+    "last_seen": "2026-12-08T01:48:10.067681Z",
     "name": "mint.slnstudio.info",
     "implementation": "",
     "version": "",
@@ -5457,7 +5457,7 @@
   {
     "url": "https://mint2.nutmix.cash",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:34.271372Z",
+    "last_seen": "2026-12-08T01:48:13.090256Z",
     "name": "mint2.nutmix.cash",
     "implementation": "",
     "version": "",
@@ -5503,7 +5503,7 @@
   {
     "url": "https://mintburnok.katanya.dev",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:34.351467Z",
+    "last_seen": "2026-12-08T01:48:13.275163Z",
     "name": "mintburnok.katanya.dev",
     "implementation": "",
     "version": "",
@@ -5548,7 +5548,7 @@
   {
     "url": "https://obsessedjerky7.lnbits.com/cashu/api/v1/L4bNfiBtTyhEpZWdt6QTb4",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:35.009117Z",
+    "last_seen": "2026-12-08T01:48:14.304136Z",
     "name": "obsessedjerky7.lnbits.com",
     "implementation": "",
     "version": "",
@@ -5593,7 +5593,7 @@
   {
     "url": "https://smilemoji.cash:3338",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:36.594624Z",
+    "last_seen": "2026-12-08T01:48:16.232666Z",
     "name": "smilemoji.cash",
     "implementation": "",
     "version": "",
@@ -5639,7 +5639,7 @@
   {
     "url": "https://stablenut.umint.cash",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:36.841441Z",
+    "last_seen": "2026-12-08T01:48:16.488083Z",
     "name": "stablenut.umint.cash",
     "implementation": "",
     "version": "",
@@ -5685,7 +5685,7 @@
   {
     "url": "https://stpaulinternet.net/cashu/api/v1/TTcmiEDSWmkefef3XqERKv",
     "status": "offline",
-    "last_seen": "2026-12-07T07:44:37.046796Z",
+    "last_seen": "2026-12-08T01:48:16.795385Z",
     "name": "stpaulinternet.net",
     "implementation": "",
     "version": "",
