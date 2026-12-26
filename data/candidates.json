@@ -12,6 +12,30 @@
     "first_seen": "2026-11-16T11:06:06.178449Z"
   },
   {
+    "raw": "https://[::a9fe:a9fe]",
+    "source": "cashumints",
+    "reason": "invalid_url",
+    "first_seen": "2026-12-26T21:38:19.236763Z"
+  },
+  {
+    "raw": "https://[::ffff:7f00:1]",
+    "source": "cashumints",
+    "reason": "invalid_url",
+    "first_seen": "2026-12-26T21:38:19.236781Z"
+  },
+  {
+    "raw": "https://[2002:a9fe:a9fe::]",
+    "source": "cashumints",
+    "reason": "invalid_url",
+    "first_seen": "2026-12-26T21:38:19.236786Z"
+  },
+  {
+    "raw": "https://[fec0::1]",
+    "source": "cashumints",
+    "reason": "invalid_url",
+    "first_seen": "2026-12-26T21:38:19.236790Z"
+  },
+  {
     "url": "https://test-mint.example.invalid",
     "source": "nip87",
     "reason": "host is a denylisted or non-public host",
