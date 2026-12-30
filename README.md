@@ -2,27 +2,30 @@
 
 An interactive directory of Cashu mints.
 
-**[Open the interactive table](https://ye0man.github.io/cashu-mint-directory/)**
+**[Open the directory](https://www.jakedat.com/projects/cashu-mint-directory)**
 
-![Cashu Mint Directory](./docs/assets/screenshot.png)
+![Cashu Mint Directory](./docs/assets/screenshot.jpg)
 
-The site is a single static page (no build step) in [`docs/`](./docs): [`index.html`](./docs/index.html), [`assets/styles.css`](./docs/assets/styles.css), and [`assets/app.js`](./docs/assets/app.js). It uses [Tabulator](https://tabulator.info/) (pinned, with SRI), is fed by [`docs/mints.json`](./docs/mints.json), and supports sorting, filtering, column resizing/reordering, and CSV/JSON export of the filtered rows. When embedded in an `<iframe>` it switches to a compact layout with a transparent background.
+This repository discovers and probes the mints and publishes the result as JSON:
+
+**[`https://ye0man.github.io/cashu-mint-directory/mints.json`](https://ye0man.github.io/cashu-mint-directory/mints.json)**
+
+The page itself is part of [jakedat.com](https://github.com/ye0man/jakedat.com) and reads that file in the browser. The old address, `https://ye0man.github.io/cashu-mint-directory/`, sends visitors there.
 
 Mint URLs are discovered from live sources ([MintRadar](https://mintradar.org), [Cashumints.space](https://cashumints.space), and NIP-87 events on Nostr), community submissions, and previously seen URLs. Every mint is then probed directly against its own `/v1/info` endpoint; source status is never trusted without that probe. See [Discovery sources](#discovery-sources).
 
 ## Features
 
-- **Summary cards**: total mints, online share, implementations, units, BOLT12/onchain support, median freshness, and time of the last probe.
-- **Filters**: free-text search, supported NUTs (all of), units, implementation, version, NUT-04 mint methods, NUT-05 melt methods, discovery source, minimum freshness, "latest version per implementation only", plus offline and test-mint toggles. **Clear filters** resets everything.
-- **Readable status**: green/red online/offline indicators, colour-coded payment-method chips (BOLT11, BOLT12, Onchain, and other/fiat methods), and struck-through methods when minting or melting is disabled.
-- **Provenance**: a **Source** column shows where each mint was discovered (MintRadar, Cashumints, NIP-87, submission, or seed data), and summary cards exclude test mints.
-- **Responsive**: on narrow screens, lower-priority columns collapse into an expandable row.
+- **Summary**: total mints, online share, implementations, units, BOLT12/onchain support, median freshness, and time of the last probe. Test mints are left out.
+- **Filters**: free-text search, supported NUTs (all of), units, implementation, version, NUT-04 mint methods, NUT-05 melt methods, discovery source, minimum freshness, latest version of each implementation only, plus offline and test-mint toggles. The filters are kept in the address, so a filtered view can be linked. **Clear filters** resets everything.
+- **Sorting** by any column, and **CSV and JSON downloads** of the filtered rows.
+- **Details**: each row opens to show the description, contacts, payment methods with their units, supported NUTs, what lowered its freshness, and where it was discovered. Methods are struck through when minting or melting is disabled.
 - **Suggest a mint**: see below.
-- **Resources**: links to the NUTs spec, Mint Auditor, Cashu docs, and more in the footer.
+- **Resources**: links to the NUTs spec, Mint Auditor, Cashu docs, and more below the table.
 
 ## Suggesting a mint
 
-1. Click **Suggest a mint** on the site (or open a [*Suggest a mint* issue](https://github.com/ye0man/cashu-mint-directory/issues/new?template=suggest-mint.yml)). The dialog can test the mint's `/v1/info` from your browser first.
+1. Click **Suggest a mint** on [the directory](https://www.jakedat.com/projects/cashu-mint-directory) (or open a [*Suggest a mint* issue](https://github.com/ye0man/cashu-mint-directory/issues/new?template=suggest-mint.yml)). The dialog can test the mint's `/v1/info` from your browser first.
 2. [`.github/workflows/mint-submission.yml`](./.github/workflows/mint-submission.yml) normalizes the URL, rejects duplicates and non-public hosts, probes `/v1/info`, and posts a report comment (updated in place if the issue is edited). The issue is labelled `validated` or `needs-attention`.
 3. A maintainer comments **`approved`**. The workflow re-validates, adds the URL to [`data/manual_mints.txt`](./data/manual_mints.txt) on a branch, and opens a pull request that closes the issue.
 4. Merging the PR triggers the update workflow, which probes the new mint and adds it to `docs/mints.json`.
@@ -61,12 +64,9 @@ python scripts/update_mints.py --dry-run --report -
 
 ## Local development
 
-```sh
-cd docs && python -m http.server 8000
-# open http://localhost:8000
-```
+The page lives in the [jakedat.com](https://github.com/ye0man/jakedat.com) repository. To see it with local data, copy `docs/mints.json` to `public/_feeds/mints.json` there and set `PUBLIC_MINTS_FEED=/_feeds/mints.json` in its `.env.development.local`.
 
-Unit tests (no network):
+Unit tests for the scripts here (no network):
 
 ```sh
 python -m unittest discover -s tests
@@ -83,16 +83,16 @@ Each mint record includes:
 - `stale_reasons`: signals that lowered the score
 - `status`: `online` or `offline`
 - `last_seen`: ISO timestamp of the last probe
-- `mint_methods`, `melt_methods`: arrays of structured method objects, e.g. `[{"method": "bolt11", "units": ["sat", "usd"]}]`. The table renders each method as a chip and shows its supported units on hover.
+- `mint_methods`, `melt_methods`: arrays of structured method objects, e.g. `[{"method": "bolt11", "units": ["sat", "usd"]}]`. The directory shows the units under each mint's details.
 - `nut4_disabled`, `nut5_disabled`: whether minting/melting is disabled
 - `pubkey`: the mint's NUT-06 pubkey, used to verify NIP-87 announcements
 - `time_offset_seconds`: absolute difference between the mint's reported `time` and the probe time
 - `discovered_via`: discovery sources that surfaced this mint (`mintradar`, `cashumints`, `nip87`, `manual`, `existing`)
 - `first_seen`: ISO timestamp of the first run that included this mint
-- `is_test`: test mint (hidden by default, excluded from summary cards)
+- `is_test`: test mint (hidden by default, excluded from the summary)
 - `nip87_announced`, `nip87_d`, `nip87_pubkey_match`: whether a NIP-87 announcement was seen, its `d` tag, and whether that tag matched the mint's pubkey
 - `aliases`: other URLs that resolve to the same mint (matched by `/v1/info` pubkey)
-- contact fields: `email`, `x`, `nostr`, `other_contact` (rendered in the table as a single **Contact** column with hyperlinks)
+- contact fields: `email`, `x`, `nostr`, `other_contact` (shown as links under each mint's details)
 
 ## Freshness scoring
 
@@ -106,4 +106,4 @@ The freshness score is computed from:
 | Contact info | 10 | Bonus for email, X, nostr, or other contact |
 | Time sync | 5 | `/v1/info.time` is within 5 minutes of UTC |
 
-By default the table hides offline and test mints. Toggle **"Include offline mints"** / **"Include test mints"** to see them, or use the **Min. freshness** slider to hide stale ones.
+By default the directory hides offline and test mints. Tick **Include offline mints** or **Include test mints** (under **More filters**) to see them, or use the **Minimum freshness** slider to hide stale ones.

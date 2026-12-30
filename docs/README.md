@@ -1,14 +1,10 @@
 # Cashu Mint Directory
 
-This folder is the GitHub Pages site for the interactive Cashu mint directory.
+This folder is published by GitHub Pages at `https://ye0man.github.io/cashu-mint-directory/`.
 
-Visit the live table:
-
-**[https://ye0man.github.io/cashu-mint-directory/](https://ye0man.github.io/cashu-mint-directory/)**
-
-- `index.html`: page shell
-- `assets/styles.css`: styles (shared design system with jakedat.com)
-- `assets/app.js`: table, filters, summary cards, and the *Suggest a mint* dialog
-- `mints.json`: data, regenerated every 6 hours by GitHub Actions
+- `mints.json`: the data, regenerated every 6 hours by GitHub Actions. Other projects read it from this address, so it must not move.
+- `index.html`: sends visitors to the directory at **[jakedat.com](https://www.jakedat.com/projects/cashu-mint-directory)**
+- `cashu_liquid.jpg`: icon and link preview image for that page
+- `assets/screenshot.jpg`: used in the repository README
 
 See the [repository README](../README.md) for features, data fields, and the mint submission flow.

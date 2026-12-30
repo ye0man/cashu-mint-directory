@@ -1,177 +1,28 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Cashu Mint Directory</title>
-  <meta name="description" content="Interactive directory of Cashu ecash mints. Filter by supported NUTs, units, payment methods, implementation, version, and freshness." />
-  <meta name="theme-color" content="#f4efe6" />
+  <title>Cashu Mint Directory has moved</title>
+  <meta name="description" content="The Cashu Mint Directory now lives at jakedat.com." />
+  <link rel="canonical" href="https://www.jakedat.com/projects/cashu-mint-directory" />
   <meta property="og:title" content="Cashu Mint Directory" />
-  <meta property="og:description" content="Interactive directory of Cashu ecash mints, probed every 6 hours via /v1/info." />
+  <meta property="og:description" content="Every known Cashu mint, probed directly every 6 hours." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://ye0man.github.io/cashu-mint-directory/" />
+  <meta property="og:url" content="https://www.jakedat.com/projects/cashu-mint-directory" />
   <meta property="og:image" content="https://ye0man.github.io/cashu-mint-directory/cashu_liquid.jpg" />
   <link rel="icon" href="cashu_liquid.jpg" type="image/jpeg" />
-
   <script>
-    // Compact, transparent layout when embedded (e.g. on jakedat.com).
-    try { if (window.self !== window.top) document.documentElement.classList.add("embedded"); }
-    catch (e) { document.documentElement.classList.add("embedded"); }
+    location.replace("https://www.jakedat.com/projects/cashu-mint-directory" + location.search + location.hash);
   </script>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/tabulator-tables@6.6.1/dist/css/tabulator.min.css"
-        integrity="sha384-xnEc77Tm0GtDMa5SK6wMci55eU0E+KodAqTli8SS1h1yHo/bRbtEZ+gTgwCEs3d6"
-        crossorigin="anonymous" />
-  <link rel="stylesheet" href="assets/styles.css" />
+  <!-- For browsers without JavaScript. Delayed so it cannot race the script and drop the query. -->
+  <meta http-equiv="refresh" content="1; url=https://www.jakedat.com/projects/cashu-mint-directory" />
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 3rem auto; max-width: 36rem; padding: 0 1rem; font: 1rem/1.5 sans-serif; }
+  </style>
 </head>
-<body class="graph-paper">
-  <div class="page ruled-margins">
-    <header class="site-header">
-      <div class="brand">
-        <img class="brand-logo" src="cashu_liquid.jpg" alt="" width="44" height="44" />
-        <div>
-          <p class="small-caps"><span class="hash">0x</span>cashu-mint-directory</p>
-          <h1>Cashu Mint Directory</h1>
-          <p class="subtitle">Every known Cashu mint, probed every six hours via its <code>/v1/info</code> endpoint.</p>
-        </div>
-      </div>
-      <div class="header-actions">
-        <button id="suggest-open" class="btn btn-primary" type="button">+ Suggest a mint</button>
-        <button id="dl-csv" class="btn" type="button">CSV</button>
-        <button id="dl-json" class="btn" type="button">JSON</button>
-      </div>
-    </header>
-
-    <section class="stats" id="stats" aria-label="Directory summary">
-      <!-- populated by app.js -->
-    </section>
-
-    <section class="filters" aria-label="Filters">
-      <div class="filters-row">
-        <div class="filter-group filter-search">
-          <label class="small-caps" for="search">Search</label>
-          <input id="search" type="search" placeholder="Name, URL, implementation&hellip;" autocomplete="off" />
-        </div>
-        <div class="filter-group">
-          <span class="small-caps" id="lbl-nuts">Supports NUTs <span class="hint">(all of)</span></span>
-          <div class="multi-select" id="ms-nuts" data-placeholder="Any NUT"></div>
-        </div>
-        <div class="filter-group">
-          <span class="small-caps" id="lbl-units">Units</span>
-          <div class="multi-select" id="ms-units" data-placeholder="Any unit"></div>
-        </div>
-        <div class="filter-group">
-          <span class="small-caps" id="lbl-impl">Type</span>
-          <div class="multi-select" id="ms-impl" data-placeholder="Any implementation"></div>
-        </div>
-        <div class="filter-group">
-          <span class="small-caps" id="lbl-version">Version</span>
-          <div class="multi-select" id="ms-version" data-placeholder="Any version"></div>
-        </div>
-        <div class="filter-group">
-          <span class="small-caps" id="lbl-mint">Mint methods <span class="hint">(NUT-04)</span></span>
-          <div class="multi-select" id="ms-mint" data-placeholder="Any method"></div>
-        </div>
-        <div class="filter-group">
-          <span class="small-caps" id="lbl-melt">Melt methods <span class="hint">(NUT-05)</span></span>
-          <div class="multi-select" id="ms-melt" data-placeholder="Any method"></div>
-        </div>
-        <div class="filter-group">
-          <span class="small-caps" id="lbl-source">Source</span>
-          <div class="multi-select" id="ms-source" data-placeholder="Any source"></div>
-        </div>
-      </div>
-      <div class="filters-row filters-row-secondary">
-        <div class="filter-group filter-range">
-          <label class="small-caps" for="min-score">Min. freshness <output id="min-score-out" for="min-score">0</output></label>
-          <input id="min-score" type="range" min="0" max="100" step="5" value="0" />
-        </div>
-        <label class="checkbox-label">
-          <input id="latest-only" type="checkbox" />
-          Latest version per implementation only
-        </label>
-        <label class="checkbox-label">
-          <input id="include-offline" type="checkbox" />
-          Include offline mints
-        </label>
-        <label class="checkbox-label">
-          <input id="include-tests" type="checkbox" />
-          Include test mints
-        </label>
-        <div class="filters-meta">
-          <span id="result-count" class="mono" aria-live="polite"></span>
-          <button id="clear-filters" class="btn btn-ghost" type="button">Clear filters</button>
-        </div>
-      </div>
-    </section>
-
-    <main>
-      <div id="mints-table"></div>
-    </main>
-
-    <footer class="site-footer">
-      <div class="footer-grid">
-        <div>
-          <p class="small-caps"><span class="hash">0x</span>resources</p>
-          <ul class="resource-list">
-            <li><a href="https://cashubtc.github.io/nuts/" target="_blank" rel="noopener">NUTs specification</a> <span class="muted">&mdash; the Cashu protocol spec</span></li>
-            <li><a href="https://mintradar.org" target="_blank" rel="noopener">MintRadar</a> <span class="muted">&mdash; uptime, latency and reliability scores</span></li>
-            <li><a href="https://cashumints.space" target="_blank" rel="noopener">Cashumints.space</a> <span class="muted">&mdash; NIP-87 reviews and mint pages</span></li>
-            <li><a href="https://audit.8333.space" target="_blank" rel="noopener">Mint Auditor</a> <span class="muted">&mdash; reliability audits of public mints</span></li>
-            <li><a href="https://docs.cashu.space" target="_blank" rel="noopener">Cashu docs</a> <span class="muted">&mdash; guides for users and mint operators</span></li>
-            <li><a href="https://cashu.space" target="_blank" rel="noopener">cashu.space</a> <span class="muted">&mdash; project home</span></li>
-            <li><a href="https://github.com/cashubtc/awesome-cashu" target="_blank" rel="noopener">awesome-cashu</a> <span class="muted">&mdash; wallets, mints, libraries</span></li>
-            <li><a href="https://github.com/cashubtc" target="_blank" rel="noopener">cashubtc on GitHub</a> <span class="muted">&mdash; Nutshell, CDK, cashu-ts</span></li>
-          </ul>
-        </div>
-        <div>
-          <p class="small-caps"><span class="hash">0x</span>about-the-data</p>
-          <p class="muted">
-            Mints are discovered from <a href="https://mintradar.org" target="_blank" rel="noopener">MintRadar</a>,
-            <a href="https://cashumints.space" target="_blank" rel="noopener">Cashumints.space</a>, NIP-87 announcements and
-            recommendations on Nostr, community submissions, and previously seen URLs &mdash; then probed directly.
-            Freshness (0&ndash;100) combines uptime, optional-NUT coverage, version age, contact info, and time sync.
-            <a href="https://github.com/ye0man/cashu-mint-directory#freshness-scoring" target="_blank" rel="noopener">Scoring details</a>.
-          </p>
-          <p class="footer-meta mono">
-            <span>last probe <span id="last-probe">&mdash;</span></span>
-            <span>&middot;</span>
-            <a href="https://github.com/ye0man/cashu-mint-directory" target="_blank" rel="noopener">source</a>
-          </p>
-        </div>
-      </div>
-    </footer>
-  </div>
-
-  <dialog id="suggest-dialog" aria-labelledby="suggest-title">
-    <form id="suggest-form" method="dialog">
-      <p class="small-caps"><span class="hash">0x</span>suggest-a-mint</p>
-      <h2 id="suggest-title">Suggest a mint</h2>
-      <p class="muted">
-        Submissions open a GitHub issue. A bot probes the mint's <code>/v1/info</code> and reports back; once a maintainer
-        approves, a pull request adds it to the directory.
-      </p>
-      <label class="small-caps" for="suggest-url">Mint URL</label>
-      <input id="suggest-url" name="url" type="url" required placeholder="https://mint.example.com" autocomplete="off" />
-      <label class="small-caps" for="suggest-notes">Notes <span class="hint">(optional)</span></label>
-      <textarea id="suggest-notes" name="notes" rows="3" placeholder="Operator, contact, anything useful&hellip;"></textarea>
-      <div id="suggest-check" class="suggest-check" aria-live="polite"></div>
-      <div class="dialog-actions">
-        <button type="button" class="btn btn-ghost" id="suggest-cancel">Cancel</button>
-        <button type="button" class="btn" id="suggest-test">Test mint</button>
-        <button type="submit" class="btn btn-primary" id="suggest-submit">Open GitHub issue &rarr;</button>
-      </div>
-    </form>
-  </dialog>
-
-  <script src="https://cdn.jsdelivr.net/npm/tabulator-tables@6.6.1/dist/js/tabulator.min.js"
-          integrity="sha384-G2ks3Wc8ERwZQbUnD+D54IZmFUlgMENIYP7tgDtz5ANc7yNyu+z0+4qn7Iit8jsH"
-          crossorigin="anonymous"></script>
-  <script src="assets/app.js"></script>
+<body>
+  <p>The Cashu Mint Directory has moved to <a href="https://www.jakedat.com/projects/cashu-mint-directory">jakedat.com/projects/cashu-mint-directory</a>.</p>
 </body>
 </html>
